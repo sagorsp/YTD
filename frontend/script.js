@@ -1,5 +1,5 @@
 // frontend/script.js
-const SERVER = "https://ytd-opdc.onrender.com"; // REPLACE with your backend
+const SERVER = "https://ytd-kay6.onrender.com"; // REPLACE with your backend
 git push --set-upstream origin main
 const fetchBtn = document.getElementById("fetchBtn");
 const downloadBtn = document.getElementById("downloadBtn");
